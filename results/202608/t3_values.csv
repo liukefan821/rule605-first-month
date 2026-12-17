@@ -1,0 +1,125 @@
+ric,rows,rows_negative,negative_fields,nonwhole_counts,invalid_dsgnt,rows_outside_group,rows_outside_group_nonzero,outside_fields,invalid_lot,invalid_type,other_month_rows_excluded,rtype
+APRT,16117,0,,0,0,0,0,,0,0,0,Broker-Dealer
+ALBS,1833,0,,0,0,0,0,,0,0,0,Broker-Dealer
+TKNG,49343,0,,0,0,0,0,,0,0,0,Broker-Dealer
+APCA,135689,0,,0,0,0,0,,0,0,0,Broker-Dealer
+ALTR,29022,0,,0,0,0,0,,0,0,0,Broker-Dealer
+HRBF,38940,0,,0,0,0,0,,0,0,0,Broker-Dealer
+AEFA,39339,0,,0,0,0,0,,0,0,0,Broker-Dealer
+APCC,132113,0,,0,0,0,0,,0,0,0,Broker-Dealer
+AVNU,17659,0,,0,0,0,0,,0,0,0,Broker-Dealer
+LGNT,18456,0,,0,0,0,0,,0,0,0,Broker-Dealer
+BFEC,7866,0,,0,0,0,0,,0,0,0,Broker-Dealer
+MTGO,9135,0,,0,0,0,0,,0,0,0,Broker-Dealer
+CIRI,24362,0,,0,0,0,0,,0,0,0,Broker-Dealer
+TPTG,8274,0,,0,0,0,0,,0,0,0,Broker-Dealer
+MULT,15946,0,,0,0,0,0,,0,0,0,Broker-Dealer
+TERA,6278,0,,0,0,0,0,,0,0,0,Broker-Dealer
+BANK,11638,0,,0,0,0,0,,0,0,0,Broker-Dealer
+FNIC,27965,0,,0,0,0,0,,0,0,0,Broker-Dealer
+CNBS,18993,0,,0,0,0,0,,0,0,0,Broker-Dealer
+CMMW,25968,0,,0,0,0,0,,0,0,0,Broker-Dealer
+DAVA,6855,0,,0,0,0,0,,0,0,0,Broker-Dealer
+DADA,11467,0,,0,0,0,0,,0,0,0,Broker-Dealer
+DWWT,57283,0,,0,0,0,0,,0,0,0,Broker-Dealer
+EDJO,35810,0,,0,0,0,0,,0,0,0,Broker-Dealer
+GWFS,31629,0,,0,0,0,0,,0,0,0,Broker-Dealer
+ETOR,5109,0,,0,0,0,0,,0,0,0,Broker-Dealer
+FIBS,317782,0,,0,0,0,0,,0,0,0,Broker-Dealer
+FTSR,7003,0,,0,0,0,0,,0,0,0,Broker-Dealer
+OHIO,24,0,,0,0,0,0,,0,0,0,Broker-Dealer
+FORS,9500,0,,0,0,0,0,,0,0,0,Broker-Dealer
+FUTC,109520,0,,0,0,0,0,,0,0,0,Broker-Dealer
+GSBD,108308,0,,0,0,0,0,,0,0,0,Broker-Dealer
+PIER,1539,0,,0,0,0,0,,0,0,0,Broker-Dealer
+SWST,12875,0,,0,0,0,0,,0,0,0,Broker-Dealer
+IBBD,314160,0,,0,0,606,0,52:606,0,0,0,Broker-Dealer
+JANY,24962,0,,0,0,0,0,,0,0,0,Broker-Dealer
+MCAP,2981,0,,0,0,0,0,,0,0,0,Broker-Dealer
+GRPS,25608,0,,0,0,0,0,,0,0,0,Broker-Dealer
+FUTM,55400,0,,0,0,0,0,,0,0,0,Broker-Dealer
+MSSB,242035,0,,0,0,0,0,,0,0,0,Broker-Dealer
+NFSC,342438,0,,0,0,0,0,,0,0,0,Broker-Dealer
+NFBS,6636,0,,0,0,0,0,,0,0,0,Broker-Dealer
+NOMA,12979,0,,0,0,0,0,,0,0,0,Broker-Dealer
+NWML,16610,0,,0,0,0,0,,0,0,0,Broker-Dealer
+NYLS,11018,0,,0,0,0,0,,0,0,0,Broker-Dealer
+TTSI,44447,0,,0,0,0,0,,0,0,0,Broker-Dealer
+OPCO,33849,0,,0,0,0,0,,0,0,0,Broker-Dealer
+PERS,110611,0,,0,0,0,0,,0,0,0,Broker-Dealer
+PFRA,6514,0,,0,0,0,0,,0,0,0,Broker-Dealer
+PNCC,13657,0,,0,0,0,0,,0,0,0,Broker-Dealer
+PBSI,231,0,,0,0,0,0,,0,0,0,Broker-Dealer
+DAIN,41435,0,,0,0,0,0,,0,0,0,Broker-Dealer
+BARD,20770,0,,0,0,0,0,,0,0,0,Broker-Dealer
+ROCK,17792,0,,0,0,0,0,,0,0,0,Broker-Dealer
+SOFI,29395,0,,0,0,0,0,,0,0,0,Broker-Dealer
+STSH,11814,0,,0,0,0,0,,0,0,0,Broker-Dealer
+SFBD,51770,0,,0,0,0,0,,0,0,0,Broker-Dealer
+PICE,25198,0,,0,0,0,0,,0,0,0,Broker-Dealer
+TWTT,65247,0,,0,0,0,0,,0,0,0,Broker-Dealer
+TCIS,17409,0,,0,0,0,0,,0,0,0,Broker-Dealer
+SSIN,18148,0,,0,0,0,0,,0,0,0,Broker-Dealer
+MKTI,15871,0,,0,0,0,0,,0,0,0,Broker-Dealer
+PWJC,45043,0,,0,0,0,0,,0,0,0,Broker-Dealer
+VGRD,125356,0,,0,0,0,0,,0,0,0,Broker-Dealer
+WLTH,10670,0,,0,0,0,0,,0,0,0,Broker-Dealer
+WBUS,149811,0,,0,0,0,0,,0,0,0,Broker-Dealer
+WEDB,7458,0,,0,0,0,0,,0,0,0,Broker-Dealer
+WBSI,16536,0,,0,0,0,0,,0,0,0,Broker-Dealer
+XPUS,3327,0,,0,0,0,0,,0,0,0,Broker-Dealer
+ALPO,31012,0,,0,0,0,0,,0,0,0,OTC Market Maker
+AEIS,2605,0,,0,0,0,0,,0,0,0,OTC Market Maker
+DWFT,22536,0,,0,0,0,0,,0,0,0,OTC Market Maker
+EDJF,2434,0,,0,0,0,0,,0,0,0,OTC Market Maker
+FUTF,8133,0,,0,0,0,0,,0,0,0,OTC Market Maker
+ETMM,264958,0,,0,0,0,0,,0,0,0,OTC Market Maker
+GSCO,103135,0,,0,0,0,0,,0,0,0,OTC Market Maker
+GNPR,285,0,,0,0,0,0,,0,0,0,OTC Market Maker
+GTSM,198210,0,,0,0,0,0,,0,0,0,OTC Market Maker
+HRTF,326624,0,,0,0,0,0,,0,0,0,OTC Market Maker
+IBFR,17779,0,,0,0,15,0,52:15,0,0,0,OTC Market Maker
+JNST,286255,0,,0,0,0,0,,0,0,0,OTC Market Maker
+JANM,1577,0,,0,0,0,0,,0,0,0,OTC Market Maker
+JRET,17071,0,,0,0,0,0,,0,0,0,OTC Market Maker
+MAXM,2499,0,,0,0,0,0,,0,0,0,OTC Market Maker
+MSFR,6149,0,,0,0,0,0,,0,0,0,OTC Market Maker
+MSCO,64973,0,,0,0,0,0,,0,0,0,OTC Market Maker
+STXG,7977,0,,0,0,0,0,,0,0,0,OTC Market Maker
+NFSF,34708,0,,0,0,0,0,,0,0,0,OTC Market Maker
+OPMM,20,0,,0,0,0,0,,0,0,0,OTC Market Maker
+RAJA,23773,0,,0,0,22774,2667,33:3310;34:3310;35:3310;36:3310;37:3310;38:3310;39:3310;40:3310;41:3310;42:3310;43:3310;44:3310;45:3310;46:3310;47:3310;48:3310;49:3310;50:3310;51:3310;52:19464;53:19464;54:19464;55:19464,0,0,0,OTC Market Maker
+RBCM,2532,0,,0,0,0,0,,0,0,0,OTC Market Maker
+SPHN,117,0,,0,0,0,0,,0,0,0,OTC Market Maker
+SFMM,21616,0,,0,0,0,0,,0,0,0,OTC Market Maker
+INTL,158496,0,,0,0,0,0,,0,0,0,OTC Market Maker
+UBSS,196162,1,11:1,0,0,0,0,,0,0,0,OTC Market Maker
+NITE,323504,0,,0,0,0,0,,0,0,0,OTC Market Maker
+VNDM,16,0,,0,0,0,0,,0,0,0,OTC Market Maker
+WLTF,1241,0,,0,0,0,0,,0,0,0,OTC Market Maker
+GTSZ,173,0,,0,0,0,0,,0,0,0,Single Dealer Trading System
+HRTS,202882,0,,0,0,0,0,,0,0,0,Single Dealer Trading System
+ISDP,28920,0,,0,0,0,0,,0,0,0,Single Dealer Trading System
+JSJX,224895,0,,0,0,0,0,,0,0,0,Single Dealer Trading System
+JSDP,172394,0,,0,0,0,0,,0,0,0,Single Dealer Trading System
+XGWD,33530,0,,0,0,0,0,,0,0,0,Single Dealer Trading System
+RBCC,66,0,,0,0,0,0,,0,0,0,Single Dealer Trading System
+TPMG,524,0,,0,0,0,0,,0,0,0,Single Dealer Trading System
+NITQ,258219,0,,0,0,0,0,,0,0,0,Single Dealer Trading System
+VIRT,61731,0,,0,0,0,0,,0,0,0,Single Dealer Trading System
+XTXE,118098,0,,0,0,0,0,,0,0,0,Single Dealer Trading System
+CODX,121044,0,,0,0,0,0,,0,0,0,ATS
+SGMT,356495,0,,0,0,0,0,,0,0,0,ATS
+IBAT,159175,0,,0,0,559,0,52:559,0,0,0,ATS
+LQNT,1120,0,,0,0,1120,32,33:32;34:32;35:32;36:32;37:32;38:32;39:32;40:32;41:32;42:32;43:32;44:32;45:32;46:32;47:32;48:32;49:32;50:32;51:32;52:1088;53:1088;54:1088;55:1088,0,0,0,ATS
+LQNA,149042,0,,0,0,87900,2768,33:32202;34:32202;35:32202;36:32202;37:32202;38:32202;39:32202;40:32202;41:32202;42:32202;43:32202;44:32202;45:32202;46:32202;47:32202;48:32202;49:32202;50:32202;51:32202;52:55698;53:55698;54:55698;55:55698,0,0,0,ATS
+MSPL,51299,0,,0,0,0,0,,0,0,0,ATS
+MSRP,69492,0,,0,0,0,0,,0,0,0,ATS
+MOAT,23283,0,,0,0,0,0,,0,0,0,ATS
+XSTM,127151,0,,0,0,0,0,,0,0,0,ATS
+CGXS,303613,0,,0,0,0,0,,0,0,0,ATS
+PURE,20136,4,43:4,0,0,0,0,,0,0,0,ATS
+STFX,46418,0,,0,0,0,0,,0,0,0,ATS
+UBSA,247027,0,,0,0,0,0,,0,0,0,ATS
+ITGP,233674,0,,0,0,0,0,,0,0,0,ATS
+KCGM,248291,0,,0,0,0,0,,0,0,0,ATS

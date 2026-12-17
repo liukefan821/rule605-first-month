@@ -1,0 +1,8 @@
+relation,description,sum_of,rics_tested,rics_with_violation,ref_E,ref_E+W,ref_neither,no_away_executions,rows_tested,rows_violating,rows_matching_neither
+I1,FilledOrderCnt <= CvrdOrderCnt,,116,0,,,,,3884575,0,
+I2,RegExctdOrderOnXchngQty <= RegExctdOrderQty,,116,0,,,,,3884575,0,
+I3,E + W <= CvrdOrderQty,,124,25,,,,,8671915,274251,
+I4,E + W + CvrdOrderCnclQty <= CvrdOrderQty,,124,26,,,,,8671915,295629,
+P1,,fields 14-21,124,,1,93,1,29,8671915,,3076
+P2,,fields 37+40+42,124,,1,94,0,29,6598054,,12
+P3,,fields 45+47+48,3,,0,1,0,2,138391,,5

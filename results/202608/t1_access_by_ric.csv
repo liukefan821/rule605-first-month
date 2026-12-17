@@ -1,0 +1,229 @@
+ric,rtype,host,outcome,listed_prev,lm_before_deadline
+APRT,Broker-Dealer,s3.com,data,yes,yes
+ACRN,Broker-Dealer,other domains,error_http_403,,
+ALBS,Broker-Dealer,s3.com,data,yes,yes
+TKNG,Broker-Dealer,other domains,data,,yes
+APCA,Broker-Dealer,other domains,data,yes,yes
+AEXG,Broker-Dealer,other domains,no_file_links,,
+ALTR,Broker-Dealer,s3.com,data,yes,yes
+HRBF,Broker-Dealer,s3.com,data,yes,yes
+AEFA,Broker-Dealer,s3.com,data,yes,yes
+APCC,Broker-Dealer,s3.com,data,yes,yes
+AQFN,Broker-Dealer,other domains,error_http_404,,
+AVNU,Broker-Dealer,s3.com,data,yes,yes
+LGNT,Broker-Dealer,s3.com,data,yes,yes
+WISE,Broker-Dealer,s3.com,error_http_404,,
+LEHM,Broker-Dealer,vista-one-solutions.com,error_curl_6,,
+BFEC,Broker-Dealer,karngroup.com,data,,
+MTGO,Broker-Dealer,other domains,data,yes,yes
+BGCE,Broker-Dealer,bestxstats.com/bxstech.com,no_month_files,,
+BNPS,Broker-Dealer,other domains,error_curl_28,,
+BTIG,Broker-Dealer,s3.com,zero_header_only,,
+CIRI,Broker-Dealer,karngroup.com,data,,
+CANT,Broker-Dealer,bestxstats.com/bxstech.com,no_month_files,,
+TPTG,Broker-Dealer,s3.com,data,yes,yes
+MULT,Broker-Dealer,karngroup.com,data,,
+TERA,Broker-Dealer,karngroup.com,data,,
+BANK,Broker-Dealer,karngroup.com,data,,
+FNIC,Broker-Dealer,karngroup.com,data,,
+CHAS,Broker-Dealer,other domains,no_file_links,,
+SBSH,Broker-Dealer,other domains,registered_pdf,,
+CGWM,Broker-Dealer,other domains,registered_pdf,,
+CODA,Broker-Dealer,s3.com,other_ric_only,,
+CNBS,Broker-Dealer,s3.com,data,yes,yes
+CMMW,Broker-Dealer,other domains,data,,
+DUBF,Broker-Dealer,other domains,challenge,,
+DAVA,Broker-Dealer,karngroup.com,data,,
+DADA,Broker-Dealer,s3.com,data,yes,yes
+DWWT,Broker-Dealer,s3.com,data,yes,yes
+EDJO,Broker-Dealer,s3.com,data,yes,yes
+GWFS,Broker-Dealer,karngroup.com,data,,
+EQHA,Broker-Dealer,other domains,challenge,,
+ETOR,Broker-Dealer,s3.com,data,yes,yes
+FIBS,Broker-Dealer,s3.com,data,yes,yes
+FTSR,Broker-Dealer,s3.com,data,yes,yes
+OHIO,Broker-Dealer,s3.com,data,yes,yes
+FFSI,Broker-Dealer,other domains,no_month_files,,
+FORS,Broker-Dealer,s3.com,data,yes,yes
+FUTC,Broker-Dealer,s3.com,data,yes,yes
+GFIS,Broker-Dealer,bestxstats.com/bxstech.com,no_month_files,,
+GSBD,Broker-Dealer,other domains,data,yes,
+FTBR,Broker-Dealer,other domains,no_file_links,,
+PIER,Broker-Dealer,s3.com,data,yes,yes
+HAPI,Broker-Dealer,other domains,challenge,,
+SWST,Broker-Dealer,s3.com,data,yes,yes
+IBBD,Broker-Dealer,other domains,data,,yes
+BRKG,Broker-Dealer,other domains,error_http_404,,
+INCH,Broker-Dealer,other domains,error_http_404,,
+JPBD,Broker-Dealer,s3.com,no_file_links,,
+JANY,Broker-Dealer,s3.com,data,yes,
+SAJM,Broker-Dealer,other domains,not_retrieved,,
+LASS,Broker-Dealer,other domains,no_month_files,,
+LEER,Broker-Dealer,bestxstats.com/bxstech.com,zero_notice,yes,yes
+LPLE,Broker-Dealer,other domains,challenge,,
+YLPL,Broker-Dealer,other domains,challenge,,
+MOFO,Broker-Dealer,other domains,registered_pdf,,
+MCAP,Broker-Dealer,s3.com,data,yes,yes
+MLWM,Broker-Dealer,other domains,no_month_files,,
+MIRA,Broker-Dealer,s3.com,zero_header_only,,
+GRPS,Broker-Dealer,karngroup.com,data,,
+FUTM,Broker-Dealer,s3.com,data,,yes
+MSSB,Broker-Dealer,s3.com,data,,
+NFSC,Broker-Dealer,s3.com,data,yes,yes
+NFBS,Broker-Dealer,s3.com,data,yes,yes
+NOMA,Broker-Dealer,s3.com,data,yes,yes
+NWML,Broker-Dealer,karngroup.com,data,,
+NYLS,Broker-Dealer,other domains,data,,
+OLMN,Broker-Dealer,other domains,no_file_links,,
+DWLY,Broker-Dealer,other domains,error_http_403,,
+TTSI,Broker-Dealer,s3.com,data,yes,yes
+OPCO,Broker-Dealer,s3.com,data,yes,yes
+OIIP,Broker-Dealer,other domains,no_month_files,,
+OIIF,Broker-Dealer,other domains,no_month_files,,
+OWIP,Broker-Dealer,other domains,no_month_files,,
+OWIN,Broker-Dealer,other domains,no_month_files,,
+PAWM,Broker-Dealer,karngroup.com,unattributed,,
+PAUL,Broker-Dealer,abelnoser.com,unattributed,,
+PICL,Broker-Dealer,other domains,no_file_links,,
+PERS,Broker-Dealer,karngroup.com,data,,
+PFRA,Broker-Dealer,karngroup.com,data,,
+PNCC,Broker-Dealer,s3.com,data,yes,yes
+PBSI,Broker-Dealer,karngroup.com,data,,
+PRIN,Broker-Dealer,other domains,no_file_links,,
+RFLA,Broker-Dealer,karngroup.com,zero_notice,,
+DAIN,Broker-Dealer,s3.com,data,yes,yes
+BARD,Broker-Dealer,s3.com,data,yes,yes
+CRFN,Broker-Dealer,other domains,no_month_files,,
+HOOD,Broker-Dealer,other domains,no_month_files,,
+ROCK,Broker-Dealer,s3.com,data,yes,yes
+ROTH,Broker-Dealer,s3.com,zero_header_only,yes,yes
+SOFI,Broker-Dealer,s3.com,data,yes,yes
+STSH,Broker-Dealer,s3.com,data,yes,yes
+SFBD,Broker-Dealer,s3.com,data,yes,
+PICE,Broker-Dealer,karngroup.com,data,,
+TWTT,Broker-Dealer,s3.com,data,yes,yes
+THIC,Broker-Dealer,other domains,challenge,,
+TIMI,Broker-Dealer,other domains,not_retrieved,,
+TCIS,Broker-Dealer,karngroup.com,data,,
+TPMR,Broker-Dealer,other domains,no_month_files,,
+TRAD,Broker-Dealer,other domains,error_http_403,,
+TFAS,Broker-Dealer,other domains,no_month_files,,
+SSIN,Broker-Dealer,karngroup.com,data,,
+MKTI,Broker-Dealer,s3.com,data,yes,yes
+PWJC,Broker-Dealer,s3.com,data,yes,yes
+CRBG,Broker-Dealer,other domains,no_month_files,,
+VGRD,Broker-Dealer,s3.com,data,yes,yes
+WLTH,Broker-Dealer,s3.com,data,yes,yes
+WBUS,Broker-Dealer,s3.com,data,yes,yes
+WEDB,Broker-Dealer,s3.com,data,yes,yes
+WBSI,Broker-Dealer,s3.com,data,yes,yes
+FNET,Broker-Dealer,other domains,no_month_files,,
+WRET,Broker-Dealer,other domains,no_month_files,,
+WBLR,Broker-Dealer,abelnoser.com,unattributed,,
+XPUS,Broker-Dealer,bestxstats.com/bxstech.com,data,yes,yes
+ALNC,OTC Market Maker,vista-one-solutions.com,error_curl_6,,
+ALPO,OTC Market Maker,other domains,data,yes,yes
+AEIS,OTC Market Maker,s3.com,data,yes,yes
+RILY,OTC Market Maker,other domains,no_file_links,,
+BERN,OTC Market Maker,vista-one-solutions.com,error_curl_6,,
+MLCO,OTC Market Maker,other domains,no_month_files,,
+KING,OTC Market Maker,fisglobal.com,zero_notice,,yes
+CSTI,OTC Market Maker,vista-one-solutions.com,error_curl_6,,
+ADAM,OTC Market Maker,vista-one-solutions.com,error_curl_6,,
+WSMM,OTC Market Maker,bestxstats.com/bxstech.com,other_ric_only,,
+CDRG,OTC Market Maker,other domains,challenge,,
+DAWA,OTC Market Maker,other domains,no_file_links,,
+DOWL,OTC Market Maker,bestxstats.com/bxstech.com,error_curl_28,,
+DWFT,OTC Market Maker,s3.com,data,yes,yes
+EDJF,OTC Market Maker,s3.com,data,yes,yes
+FUTF,OTC Market Maker,s3.com,data,yes,yes
+ETMM,OTC Market Maker,s3.com,data,yes,yes
+GSCO,OTC Market Maker,other domains,data,yes,
+GNPR,OTC Market Maker,s3.com,data,yes,yes
+GTSM,OTC Market Maker,s3.com,data,yes,yes
+GUGS,OTC Market Maker,other domains,no_month_files,,
+HRTF,OTC Market Maker,s3.com,data,yes,yes
+IBCO,OTC Market Maker,other domains,other_ric_only,,
+IBFR,OTC Market Maker,other domains,data,,yes
+FRAC,OTC Market Maker,other domains,error_http_404,,
+JPMS,OTC Market Maker,s3.com,no_file_links,,
+JNST,OTC Market Maker,other domains,data,yes,
+JSCA,OTC Market Maker,other domains,other_ric_only,,
+JANM,OTC Market Maker,s3.com,data,yes,
+JEFF,OTC Market Maker,other domains,summary_only,yes,yes
+JLEQ,OTC Market Maker,s3.com,other_ric_only,,
+JRET,OTC Market Maker,s3.com,data,yes,yes
+KBWI,OTC Market Maker,s3.com,zero_header_only,yes,yes
+KEYB,OTC Market Maker,fisglobal.com,zero_notice,,yes
+MACQ,OTC Market Maker,vista-one-solutions.com,error_curl_6,,
+MAXM,OTC Market Maker,s3.com,data,yes,yes
+MZHO,OTC Market Maker,s3.com,zero_header_only,yes,yes
+MSFR,OTC Market Maker,s3.com,data,,
+MSCO,OTC Market Maker,s3.com,data,yes,yes
+STXG,OTC Market Maker,s3.com,data,yes,yes
+NFSF,OTC Market Maker,s3.com,data,yes,yes
+OPMM,OTC Market Maker,s3.com,data,yes,yes
+PUMA,OTC Market Maker,other domains,no_file_links,,
+RAJA,OTC Market Maker,fisglobal.com,data,,yes
+RBCM,OTC Market Maker,s3.com,data,yes,yes
+SGAS,OTC Market Maker,other domains,no_month_files,,
+SPHN,OTC Market Maker,bestxstats.com/bxstech.com,data,yes,
+STFL,OTC Market Maker,s3.com,other_ric_only,,
+SFMM,OTC Market Maker,s3.com,data,yes,
+INTL,OTC Market Maker,s3.com,data,yes,yes
+SUFI,OTC Market Maker,other domains,no_file_links,,
+VERT,OTC Market Maker,bestxstats.com/bxstech.com,no_month_files,,
+SOHW,OTC Market Maker,other domains,no_month_files,,
+SOHO,OTC Market Maker,s3.com,other_ric_only,,
+UBSS,OTC Market Maker,s3.com,data,yes,yes
+NITE,OTC Market Maker,other domains,data,yes,yes
+VNDM,OTC Market Maker,s3.com,data,yes,yes
+WABR,OTC Market Maker,s3.com,other_ric_only,,
+WLTF,OTC Market Maker,s3.com,data,yes,yes
+WELS,OTC Market Maker,other domains,no_month_files,,
+BBOK,Single Dealer Trading System,vista-one-solutions.com,error_curl_6,,
+BMOC,Single Dealer Trading System,vista-one-solutions.com,error_curl_6,,
+CDED,Single Dealer Trading System,other domains,challenge,,
+GTSZ,Single Dealer Trading System,s3.com,data,yes,yes
+HRTS,Single Dealer Trading System,s3.com,data,yes,yes
+ISDP,Single Dealer Trading System,other domains,data,,yes
+JPDA,Single Dealer Trading System,s3.com,no_file_links,,
+JSJX,Single Dealer Trading System,other domains,data,yes,
+JSDP,Single Dealer Trading System,s3.com,data,yes,yes
+XGWD,Single Dealer Trading System,other domains,data,yes,yes
+OLDM,Single Dealer Trading System,other domains,no_file_links,,
+RBCC,Single Dealer Trading System,s3.com,data,yes,yes
+SGSD,Single Dealer Trading System,other domains,no_month_files,,
+TPMG,Single Dealer Trading System,other domains,data,yes,yes
+RHCO,Single Dealer Trading System,fisglobal.com,zero_notice,,yes
+SOHS,Single Dealer Trading System,other domains,no_month_files,,
+NITQ,Single Dealer Trading System,other domains,data,yes,yes
+VIRT,Single Dealer Trading System,other domains,data,yes,yes
+XTXE,Single Dealer Trading System,s3.com,data,yes,yes
+ALPX,ATS,other domains,no_file_links,,
+LATS,ATS,vista-one-solutions.com,error_curl_6,,
+BNPX,ATS,other domains,error_curl_28,,
+ONEC,ATS,other domains,registered_pdf,,
+CODX,ATS,s3.com,data,yes,yes
+SGMT,ATS,other domains,data,yes,
+MLIX,ATS,other domains,no_month_files,,
+ICBX,ATS,other domains,no_file_links,,
+IBAT,ATS,other domains,data,,yes
+IATS,ATS,other domains,other_ric_only,,
+JPBX,ATS,s3.com,no_file_links,,
+JPMX,ATS,s3.com,no_file_links,,
+EBXL,ATS,other domains,no_month_files,,
+LQNT,ATS,other domains,data,yes,
+LQNA,ATS,other domains,data,yes,
+MSPL,ATS,s3.com,data,yes,yes
+MSRP,ATS,s3.com,data,yes,yes
+MOAT,ATS,s3.com,data,yes,yes
+XSTM,ATS,s3.com,data,yes,yes
+CGXS,ATS,other domains,data,yes,yes
+PURE,ATS,other domains,data,yes,yes
+STFX,ATS,s3.com,data,yes,yes
+UBSA,ATS,s3.com,data,yes,yes
+ITGP,ATS,other domains,data,yes,yes
+KCGM,ATS,other domains,data,yes,yes
+CLKA,Exchange Market Maker,fisglobal.com,other_ric_only,,
+PIPR,Exchange Market Maker,other domains,registered_pdf,,

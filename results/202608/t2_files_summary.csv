@@ -1,0 +1,19 @@
+flag,description,rics,of
+name_plan_v,"file named [RIC][YYYYMM].zip holding [RIC][YYYYMM].txt, or [RIC][YYYYMM].gz (Plan V)",115,129
+t_prefix_name,file name starts with T + RIC,5,129
+nested_zip,detailed report inside a zip inside the zip,3,129
+uncompressed,detailed report posted uncompressed,3,129
+comma_delimited,detailed report comma-delimited,0,129
+no_header_row,no header row,5,129
+trailing_delimiter,delimiter at the end of each line,2,129
+field2_not_ric,RprtEntityCd differs from the registered RIC,3,129
+codes_outside_lists,LotSizeFlag / OrderSize / OrderType values outside Exhibit A lists,2,129
+over_240_per_symbol,more than 240 records for a symbol,0,129
+duplicate_keys,repeated symbol / size / order-type records,0,129
+other_month_rows,rows dated another month,0,129
+malformed_rows,rows with a field count other than 55,0,129
+header_only,detailed report without data rows,5,129
+same_file_as_other_ric,file content identical to another RIC's file with rows,0,129
+macos_metadata,__MACOSX entries in the zip,16,129
+summary_csv,summary report CSV among own files,125,129
+pdf,PDF among own files,126,129

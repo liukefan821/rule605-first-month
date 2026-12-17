@@ -1,0 +1,6 @@
+check,description,rics,of,rows
+rows_negative,negative values in fields without the signed note,2,124,5
+nonwhole_counts,non-whole values in fields 8 or 52,0,124,0
+invalid_dsgnt,DsgntParticipant outside Exhibit A list,0,124,0
+rows_outside_group,fields 33-55 filled for order types outside their group,6,124,112974
+rows_outside_group_nonzero,"same, non-zero values",3,124,5467
