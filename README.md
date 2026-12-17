@@ -66,11 +66,11 @@ Each script exits with 1 on an input error and does not write into a non-empty o
 | rule605_snapshot.py | c350bfdc3a308cd120d57334c95532a4619c55d0d4f05756963c4db494750ed8 |
 | rule605_load_v3.py | 40f2d9600ee905103371efecb63aab11611bfa0e2fe5f8d67083b950f87b61ad |
 | rule605_tables.py | 280f82e8306dcf0bede11fbbe13a40f3ba3856befd449d4213db02988195a781 |
-| rule605_followup_checks.py | 2f70d75458aa1191eac4caf4e4e143610e1fb37b10161df4739515430fefbea8 |
+| rule605_followup_checks.py | cb2acd59c48580ce321c84529a5ba89a44ed13fb79af14fe753dff8372729a1a |
 
 ## Use of AI
 
-The scripts were written with Claude (Anthropic). The author ran the collection and the analysis and is responsible for the content.
+The scripts were written with Claude (Anthropic). The author collected the data, ran the analysis and is responsible for the content.
 
 ## License
 

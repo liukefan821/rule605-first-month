@@ -1,0 +1,13 @@
+{
+  "tool": "rule605_followup_checks v1",
+  "month": "202608",
+  "python": "3.13.5",
+  "numpy": "2.1.3",
+  "pyarrow": "24.0.0",
+  "started_utc": "2026-12-17T16:47:02Z",
+  "finished_utc": "2026-12-17T16:47:11Z",
+  "streams": 124,
+  "streams_skipped_shared": [],
+  "rows": 8671915,
+  "rows_excess": 274251
+}

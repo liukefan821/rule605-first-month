@@ -11,10 +11,11 @@ Scale of the ratio fields (market and marketable limit orders, MXXNN and LYNNN)
          rows with ExctdOrderAvgQuotSprd > 0 and |AvgEffctvSprd| > 0
   r_eff  AvgEffctvSprdPct / (AvgEffctvSprd / ExctdOrderMidPtAvg)
          rows with ExctdOrderMidPtAvg > 0 and |AvgEffctvSprd| > 0
-  Each reported field is a share-weighted average of order-level ratios and the
-  divisor is a ratio of averages, so the two need not agree row by row; the
-  median over rows is reported. A field stored as a fraction gives a median
-  near 1, a field stored in percent a median near 100.
+  Exhibit A writes both fields as decimal fractions (10% as 0.1). Field 36 is
+  defined as the average effective spread divided by the average quoted spread.
+  Field 35 is an average percentage spread, so r_eff need not be 1 row by row.
+  The median over rows is reported: near 1 for a field stored as a fraction,
+  near 100 for a field stored in percent.
 
 Executed shares above covered shares (all order types)
   Rows where E + W > CvrdOrderQty by more than 1e-4 + 1e-6 * max(|x|, |y|), the
